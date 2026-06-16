@@ -26,8 +26,8 @@
     "@koa/cors": "^5.0.0",
     "@koa/router": "^12.0.1",
     "@temporalio/activity": "^1.9.0",
-    "@temporalio/client": "^1.9.0",
-    "@temporalio/worker": "^1.9.0",
+    "@temporalio/client": "^1.18.0",
+    "@temporalio/worker": "^1.18.0",
     "@temporalio/workflow": "^1.9.0",
     "bpmn-js": "^17.0.2",
     "bpmn-moddle": "^8.1.0",
@@ -37,7 +37,7 @@
     "nanoid": "3.x"
   },
   "devDependencies": {
-    "@temporalio/testing": "^1.9.0",
+    "@temporalio/testing": "^1.18.0",
     "@tsconfig/node16": "^1.0.0",
     "@types/bpmn-moddle": "^5.1.10",
     "@types/koa": "^2.15.0",
